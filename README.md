@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0014-longest-common-prefix) |
+| [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0136-single-number) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0189-rotate-array) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## String
@@ -108,5 +110,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
