@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0014-longest-common-prefix) |
 | [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0059-spiral-matrix-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0169-majority-element) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0059-spiral-matrix-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/1929-concatenation-of-array) |
@@ -112,4 +114,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
