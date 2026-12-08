@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0704-binary-search) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/1929-concatenation-of-array) |
@@ -115,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0059-spiral-matrix-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
