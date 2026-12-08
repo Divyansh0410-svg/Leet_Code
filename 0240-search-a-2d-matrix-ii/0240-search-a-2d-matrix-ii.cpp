@@ -12,7 +12,7 @@ public:
             if(target == element){
                 return 1;
 
-            }else if(element > target){
+            }else if(target < element){
                 col--;
 
             }else{
