@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0238-product-of-array-except-self) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0704-binary-search) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0169-majority-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0240-search-a-2d-matrix-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -118,9 +120,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0240-search-a-2d-matrix-ii) |
 ## Binary Search
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
