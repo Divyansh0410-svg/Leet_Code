@@ -12,11 +12,11 @@ public:
             if(target == element){
                 return 1;
 
-            }else if(target > element){
-                row++;
+            }else if(target < element){
+                col--;
 
             }else{
-                col--;
+                row++;
             }
         }
         return 0;
