@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0283-move-zeroes) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## String
 |  |
@@ -127,4 +129,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0704-binary-search) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Divyansh0410-svg/Leet_Code/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
